@@ -36,4 +36,6 @@ scp需要扩展的功能和ssh一致
 
 
 ## 总结
-平台shell以linux shell为基础,并对ssh/scp进行了增强,总体来说与linux shell差别不大.
+平台shell以linux shell为基础,并对ssh/scp进行了增强,  
+增强后的ssh/scp和原来的命令原理不通,并不是直接调用系统的ssh/scp而是通过底层的功能来在制定服务器执行命令或传输文件.
+但从使用角度来说与linux shell差别不大.
