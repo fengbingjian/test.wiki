@@ -33,3 +33,6 @@ ssh命令需要改变的一点就是脚本的传递问题,系统很可能传递�
 ### scp
 scp需要扩展的功能和ssh一致
 
+
+## 总结
+平台shell以linux shell为基础,并对ssh/scp进行了增强,总体来说与linux shell差别不大.
