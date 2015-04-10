@@ -17,9 +17,7 @@ ssh命令需要改变的一点就是脚本的传递问题,系统很可能传递�
  我们可能需要登录到应用的某一特定服务器上面,但是他的ip/域名都是不确定的,例如以下几种情况
 
 1. 登录到namenode/second namenode
-
-` ssh ${s[namenode]} `
-
+> ssh ${s[namenode]} 
 1. 登录到第一台服务器
 ` ssh ${s[first]} `
 1. 随便登录到一台服务器
