@@ -29,3 +29,6 @@ ssh命令需要改变的一点就是脚本的传递问题,系统很可能传递�
 ` ssh ${s[all]} `
 ` ssh ${s[datanode]} `
 
+### scp
+scp需要扩展的功能和ssh一致
+
